@@ -1,0 +1,23 @@
+### TEST GET / WEBSITE
+
+GET http://localhost:2424
+
+
+### TEST GET / DASHBOARD
+GET http://localhost:2424/dashboard
+
+### DATA ENDPOINT
+GET http://localhost:2424/api/data
+
+### DATA ENDPOINT FOR ADDING A USER
+POST http://localhost:2424/api/data
+Content-Type: application/json
+
+{
+  "name": "mathman",
+  "school": "Mac jones"
+}
+
+### DATA ENDPOINT FOR DELETING A USER
+DELETE http://localhost:2424/api/data
+

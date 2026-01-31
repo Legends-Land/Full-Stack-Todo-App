@@ -1,0 +1,4 @@
+To run my program in for CHAP 3
+cd Chap 3 run npm run dev
+
+To run chap 4 do the same. Once it tells me my port is running. Go to the web browser and go the that port using localhost
